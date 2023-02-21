@@ -1,1 +1,1 @@
-![Daily Moo'd DB Schema](https://cdn.discordapp.com/attachments/1077123206135169065/1077398381028180029/image.png)
+![Daily Moo'd DB Schema](https://cdn.discordapp.com/attachments/1077123206135169065/1077422751809294417/image.png)
