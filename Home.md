@@ -6,4 +6,4 @@ Welcome to the Daily Moo'd wiki!
 
 3. [User Stories](https://github.com/keenlyhere/daily-mood/wiki/User-Stories)
 
-4. Wireframes
+4. [Wireframes](https://github.com/keenlyhere/daily-mood/wiki/Wireframes)
