@@ -8,7 +8,7 @@
 ![Daily Moo'd Sign Up Page](https://media.discordapp.net/attachments/1077123206135169065/1077653970392203465/Screenshot_2023-02-21_at_10.11.56_AM.png)
 
 ## Daily View Page
-![Daily Moo'd Daily View Page](https://media.discordapp.net/attachments/1077123206135169065/1077429280474140682/Screenshot_2023-02-20_at_7.19.02_PM.png)
+![Daily Moo'd Daily View Page](https://cdn.discordapp.com/attachments/1077123206135169065/1077697932217819206/Screenshot_2023-02-21_at_1.06.31_PM.png)
 
 ## Monthly View Page
 ![Daily Moo'd Monthly View Page](https://media.discordapp.net/attachments/1077123206135169065/1077428448370380810/Screenshot_2023-02-20_at_7.14.43_PM.png)
